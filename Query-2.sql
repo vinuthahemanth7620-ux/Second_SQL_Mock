@@ -1,0 +1,4 @@
+SELECT LOWER(ename), sal * 12, ROUND(SQRT(sal), 2)
+FROM emp
+WHERE ename LIKE '%A%'
+AND sal BETWEEN 2000 AND 8000;
